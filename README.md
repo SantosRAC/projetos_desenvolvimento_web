@@ -81,13 +81,13 @@ G -- Não --> J[Fica na main_dev para novos ajustes]
 
 ### Estrutura de Branches
 
-| Branch      | Descrição                               | Permissão                                  |
-| ----------- | --------------------------------------- | ------------------------------------------ |
-| `main`      | Produção                                | Apenas Renato, Kelly e Diego               |
-| `main_dev`  | Desenvolvimento principal               | Todos os desenvolvedores                   |
-| `feature/*` | Novas funcionalidades                   | Todos                                      |
-| `bugfix/*`  | Correções de bugs                       | Todos                                      |
-| `hotfix/*`  | Correções emergenciais direto para main | Renato, Kelly e Diego (ou caso autorizado) |
+| Branch      | Descrição                               | Permissão                                  | Exemplo de Branch                 |
+| ----------- | --------------------------------------- | ------------------------------------------ | --------------------------------- |
+| `main`      | Produção                                | Apenas Renato, Kelly e Diego               | -                                 |
+| `main_dev`  | Desenvolvimento principal               | Todos os desenvolvedores                   | -                                 |
+| `feature/*` | Novas funcionalidades                   | Todos                                      | `feature/joao_tf_implementation`  |
+| `bugfix/*`  | Correções de bugs                       | Todos                                      | `bugfix/gustavo_svi_broken_graph` |
+| `hotfix/*`  | Correções emergenciais direto para main | Renato, Kelly e Diego (ou caso autorizado) | `hotfix/renato_sql_injection_fix` |
 
 ---
 
